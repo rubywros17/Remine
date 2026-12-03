@@ -142,6 +142,7 @@ flutter run --dart-define=DATA=device --dart-define=API_BASE=http://<서버 주�
 
 ## 📄 Docs
 
+- [📒 노션 포트폴리오 (트러블슈팅 · 의사결정 · 회고)](https://remine-app-portfolio.notion.site/Remine-Project-Portfolio-3f269803616781c8b8d7f83764dfde67)
 - [서비스 기획서 (API 명세 포함)](docs/spec.md)
 - [LLM 분류 실험 요약](experiment/SUMMARY.md)
 - [주요 결정 기록](docs/decisions.md)
